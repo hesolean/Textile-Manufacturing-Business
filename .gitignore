@@ -1,0 +1,41 @@
+# Terraform files
+
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Sensitive variable files
+
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+
+*.tfplan
+
+# CLI configuration files
+
+.terraformrc
+terraform.rc
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDE
+
+.vscode/
+.idea/
+
+# Python virtual env (si tu ajoutes des scripts plus tard)
+
+venv/
+**pycache**/
+
+# Credentials
+
+credentials.json
+*.key.json
+service-account.json
